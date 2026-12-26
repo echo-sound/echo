@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a12">
+  <title>Эхо — найди своё звучание</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #f5f3ff;
+      background: radial-gradient(ellipse at 50% 0%, #292044 0%, #10101b 45%, #080910 100%);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1000px; margin: auto; padding: 28px 22px 60px; }
+    header { display:flex; align-items:center; gap:12px; }
+    .logo {
+      width:48px; height:48px; border-radius:16px;
+      display:grid; place-items:center;
+      background:linear-gradient(135deg,#a78bfa,#5750a8);
+      font-size:25px; box-shadow:0 0 35px #8b5cf655;
+    }
+    .brand { font-size:23px; font-weight:800; letter-spacing:3px; }
+    .tag { color:#aaa4c5; font-size:12px; margin-top:4px; }
+    .hero { text-align:center; padding:85px 0 55px; }
+    .eyebrow { color:#b9a5ff; letter-spacing:3px; font-size:11px; }
+    h1 { font-size:clamp(38px,8vw,68px); margin:20px 0; line-height:1.08; }
+    h1 span { color:#b7a2ff; }
+    .lead { max-width:570px; margin:0 auto; color:#b8b5c9; line-height:1.7; }
+    .visual {
+      margin:38px auto 28px; max-width:700px; min-height:210px;
+      border:1px solid #ffffff18; border-radius:28px;
+      background:linear-gradient(135deg,#28213d,#121725 60%,#292044);
+      display:grid; place-items:center; overflow:hidden;
+      box-shadow:0 25px 90px #0008;
+    }
+    .sound { font-size:65px; letter-spacing:8px; color:#c4b5fd; text-shadow:0 0 35px #a78bfa; }
+    .download {
+      display:inline-block; padding:17px 30px; border-radius:16px;
+      color:white; text-decoration:none; font-weight:bold;
+      background:linear-gradient(110deg,#8b72e9,#6554bd);
+      box-shadow:0 10px 35px #8066e955;
+      transition:.2s;
+    }
+    .download:hover { transform:translateY(-3px); filter:brightness(1.12); }
+    .note { color:#88849d; font-size:12px; margin-top:14px; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:15px; margin-top:45px; }
+    .feature { padding:23px; border:1px solid #ffffff14; border-radius:20px; background:#ffffff08; }
+    .feature b { display:block; margin:12px 0 8px; }
+    .feature p { color:#aaa7bb; font-size:14px; line-height:1.6; margin:0; }
+    footer { text-align:center; color:#77738a; font-size:12px; margin-top:65px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo">Э</div>
+      <div>
+        <div class="brand">ЭХО</div>
+        <div class="tag">ЗВУКОВОЕ ПРОСТРАНСТВО</div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">ТВОЁ СОСТОЯНИЕ · ТВОЁ ЗВУЧАНИЕ</div>
+      <h1>Найди своё<br><span>звучание</span></h1>
+      <p class="lead">
+        Музыка и атмосферы под твоё настроение.
+        Создай собственное звуковое пространство вместе с Эхо.
+      </p>
+
+      <div class="visual">
+        <div class="sound">〰 ♪ 〰</div>
+      </div>
+
+      <a
+  class="download"
+  href="https://github.com/89520196755papa-commits/echo/raw/refs/heads/main/downloads/app-debug.apk"
+  id="download"
+  download="Echo.apk"
+>
+  ↓ Скачать Эхо для Android
+</a>
+      <div class="note">Android · Тестовая версия · APK</div>
+    </section>
+
+    <section class="features">
+      <article class="feature">
+        <div>🌧️</div>
+        <b>Атмосферы</b>
+        <p>Дождь, лес, море и звуки города для разных настроений.</p>
+      </article>
+      <article class="feature">
+        <div>🎧</div>
+        <b>Твой плеер</b>
+        <p>Управляй воспроизведением и создавай свою музыкальную коллекцию.</p>
+      </article>
+      <article class="feature">
+        <div>✨</div>
+        <b>Твоё пространство</b>
+        <p>Добавляй собственные аудиозаписи и сохраняй любимые треки.</p>
+      </article>
+    </section>
+
+    <footer>Эхо · Звуковое пространство для твоего момента</footer>
+  </main>
+</body>
+</html>
